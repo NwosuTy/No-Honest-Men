@@ -1,0 +1,91 @@
+fileFormatVersion: 2
+guid: 92e8bf8aa2f29ea4f9489e135d7e96d3
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\scene.bin
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\scene.bin
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Body_diffuse.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Body_diffuse.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Body_specularGlossiness.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Body_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Body_normal.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Body_normal.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Bottom_diffuse.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Bottom_diffuse.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Bottom_specularGlossiness.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Bottom_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Bottom_normal.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Bottom_normal.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Eyewear_diffuse.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Eyewear_diffuse.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Eyewear_specularGlossiness.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Eyewear_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Glove_diffuse.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Glove_diffuse.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Glove_specularGlossiness.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Glove_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Glove_normal.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Glove_normal.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_diffuse.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_diffuse.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_specularGlossiness.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_normal.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_normal.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Shoes_diffuse.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Shoes_diffuse.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Shoes_specularGlossiness.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Shoes_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\Shoes_normal.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\Shoes_normal.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_6_diffuse.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_6_diffuse.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_6_specularGlossiness.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_6_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_6_normal.png
+    assetPath: Assets\No Honest Man\Third Party Art Assets\detective\textures\material_6_normal.png
+  reportItems: []
